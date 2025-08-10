@@ -15,7 +15,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.post('/submit', (req, res) => {
   const { name, email, message } = req.body;
   console.log('Received:', name, email, message);
-  res.json({ message: 'Form submitted and you can enjoy your day!' });
+  res.json({ message: 'Form submitted and you can enjoy your months!' });
 });
 
 // Serve index.html on root access
